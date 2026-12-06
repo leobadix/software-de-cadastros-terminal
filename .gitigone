@@ -1,0 +1,11 @@
+# Executáveis e arquivos compilados (Windows/Linux)
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.bin
+
+# Pastas de build e configurações locais de IDE
+build/
+.vscode/
